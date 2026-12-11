@@ -37,7 +37,7 @@ jobs:
       tests: '["test:init"]'
 
   tests-e2e:
-    uses: digicatapult/shared-workflows/.github/workflows/tests-e2e-poetry.yml@main
+    uses: digicatapult/shared-workflows/.github/workflows/tests-e2e-poetry.yml@bug/pipx-private-home-ci
     needs: [tests-poetry, tests-npm]
     permissions:
       contents: read
@@ -62,7 +62,7 @@ jobs:
       trufflehog_extra_args: "--results=verified,unknown --log-level=2"
 
   tests-poetry:
-    uses: digicatapult/shared-workflows/.github/workflows/tests-poetry.yml@main
+    uses: digicatapult/shared-workflows/.github/workflows/tests-poetry.yml@bug/pipx-private-home-ci
     permissions:
       contents: read
     with:
