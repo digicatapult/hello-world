@@ -48,7 +48,7 @@ jobs:
       test_command: 'E2E_TARGET=node npm run test:playwright && E2E_TARGET=python npm run test:playwright'
 
   static-checks-poetry:
-    uses: digicatapult/shared-workflows/.github/workflows/static-checks-poetry.yml@main
+    uses: digicatapult/shared-workflows/.github/workflows/static-checks-poetry.yml@bug/pipx-private-home-ci
     permissions:
       security-events: write
       contents: read
