@@ -37,7 +37,7 @@ jobs:
       seed_command: 'npm run db:seed'
 
   migration-checks-poetry:
-    uses: digicatapult/shared-workflows/.github/workflows/migration-checks-poetry.yml@main
+    uses: digicatapult/shared-workflows/.github/workflows/migration-checks-poetry.yml@bug/migration-checks-base-python
     permissions:
       contents: read
 
