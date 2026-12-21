@@ -1,6 +1,6 @@
 {
   "name": "hello-world",
-  "version": "2.4.7",
+  "version": "2.4.8",
   "description": "A minimally-useful NPM package",
   "homepage": "https://github.com/digicatapult/hello-world#readme",
   "bugs": {
@@ -30,9 +30,9 @@
     "pg": "^8.23.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "playwright-ctrf-json-reporter": "^0.4.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
